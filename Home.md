@@ -5,4 +5,4 @@ Some Crafting Recipes in this Wiki are out of date. We recommend using [NEI](htt
 
 # Status of Integration
 
-See this: [Issue #124](https://github.com/TheOnlySilverClaw/Reforged/issues/124)
+See this: [Issue #1](https://github.com/ThexXTURBOXx/Reforged-Integration/issues/1)

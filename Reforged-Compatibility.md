@@ -8,4 +8,6 @@
 | 0.2.2 | 0.7-pre1 |
 | 0.2.3 | 0.7-pre1 |
 | 0.2.4 | 0.7-pre1 |
-| 0.3 | > 0.7-pre4 |
+| 0.3 | > 0.7-pre1 |
+
+Please note, that < 0.7-pre1 means, that 0.7-pre1 is *not* supported, but all versions below it. Therefor, > 0.7-pre1 means, that all version newer than 0.7-pre1 are supported, but *not* 0.7-pre1 itself.

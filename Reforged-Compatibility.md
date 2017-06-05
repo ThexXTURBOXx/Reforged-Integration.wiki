@@ -10,6 +10,6 @@
 | 0.2.4 | 0.7-pre1 |
 | 0.3 | 0.7-pre1 to 0.7-final |
 
-*UPCOMING* 0.4 will be for 0.7.1
+*UPCOMING* 0.4 will be for 0.7.3
 
 Please note, that e.g. > 0.7-pre1 means, that all versions newer than 0.7-pre1 are supported, but **not** 0.7-pre1 itself.
